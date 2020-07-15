@@ -28,3 +28,7 @@ In general, it can save your users from a long recompilation and, in some cases,
 By using GitHub facilities ([Releases](https://docs.github.com/en/github/administering-a-repository/about-releases)
 and [Actions](https://github.com/features/actions)) the whole process of publishing and subsequent installations are secure,
 transparent, inexpensive, or even free for public repositories.
+
+# General information
+
+All general information for both utilities are in [install-artifact-from-github's wiki](https://github.com/uhop/install-artifact-from-github/wiki).
